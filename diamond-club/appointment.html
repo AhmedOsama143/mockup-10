@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book an Appointment | Diamond Club by Sabry Amin</title>
+    <meta
+      name="description"
+      content="Book a private appointment at Diamond Club by Sabry Amin. Experience our collections in an intimate, personalised showroom setting."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav nav--solid">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">Diamond Club</a>
+        <div class="nav__links">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="collections.html" class="nav__link">Collections</a>
+          <a href="about.html" class="nav__link">About</a>
+          <a href="contact.html" class="nav__link">Contact</a>
+          <a href="appointment.html" class="nav__link nav__link--active"
+            >Appointment</a
+          >
+        </div>
+        <div class="nav__icons">
+          <a
+            href="https://instagram.com/diamondclubjewelleryy"
+            target="_blank"
+            class="nav__icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="tel:+20XXXXXXXXX" class="nav__icon"
+            ><i class="fas fa-phone"></i
+          ></a>
+        </div>
+        <div class="nav__toggle"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+
+    <!-- Appointment Split Layout -->
+    <section class="appointment-grid" style="margin-top: 64px">
+      <!-- Image Side -->
+      <div class="appointment-image">
+        <img
+          src="images/hero-appointment.jpg"
+          alt="Diamond Club showroom"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Form Side -->
+      <div class="appointment-form">
+        <div id="appointment-form-wrapper">
+          <p class="section-label">Private Viewing</p>
+          <h1 class="appointment-form__title">Book an Appointment</h1>
+          <p class="appointment-form__subtitle">
+            Experience our collections in an intimate, personalised setting. One
+            of our jewellery consultants will guide you through every detail.
+          </p>
+
+          <form id="appointment-form">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input
+                type="text"
+                class="form-input"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input
+                type="email"
+                class="form-input"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input
+                type="tel"
+                class="form-input"
+                placeholder="+20 XXX XXX XXXX"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Preferred Showroom</label>
+              <select class="form-select" required>
+                <option value="" disabled selected>Select a location</option>
+                <option>Beverly Hills, Sheikh Zayed</option>
+                <option>Mohandseen, Giza</option>
+                <option>Downtown Cairo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Preferred Date</label>
+              <input type="date" class="form-input" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Preferred Time</label>
+              <select class="form-select" required>
+                <option value="" disabled selected>Select a time slot</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Interest</label>
+              <select class="form-select">
+                <option value="" disabled selected>
+                  What are you looking for?
+                </option>
+                <option>Engagement Ring</option>
+                <option>Wedding Bands</option>
+                <option>Necklace / Pendant</option>
+                <option>Bracelet / Bangle</option>
+                <option>Earrings</option>
+                <option>Bespoke Design</option>
+                <option>Gift Consultation</option>
+                <option>Just Browsing</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Additional Notes</label>
+              <textarea
+                class="form-textarea"
+                placeholder="Any special requests or details..."
+                rows="3"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%">
+              Confirm Appointment
+            </button>
+          </form>
+        </div>
+
+        <!-- Confirmation -->
+        <div class="confirmation-message">
+          <div class="confirmation-message__icon">
+            <i class="fas fa-check"></i>
+          </div>
+          <h2 class="confirmation-message__title">Appointment Confirmed</h2>
+          <p class="confirmation-message__text">
+            Thank you for booking with Diamond Club. Our team will contact you
+            within 24 hours to confirm the details of your private viewing.
+          </p>
+          <a href="index.html" class="btn btn-primary" style="margin-top: 28px"
+            >Return Home</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <p class="footer__brand-name">Diamond Club</p>
+            <p class="footer__brand-text">
+              Handcrafted luxury diamond and gold jewellery by Sabry Amin. Where
+              elegance meets distinction since 1995.
+            </p>
+            <div class="footer__social">
+              <a
+                href="https://instagram.com/diamondclubjewelleryy"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div>
+            <p class="footer__heading">Quick Links</p>
+            <a href="collections.html" class="footer__link">Collections</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="appointment.html" class="footer__link">Book Appointment</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+          </div>
+          <div>
+            <p class="footer__heading">Collections</p>
+            <a href="collections.html#rings" class="footer__link">Rings</a>
+            <a href="collections.html#necklaces" class="footer__link"
+              >Necklaces</a
+            >
+            <a href="collections.html#bracelets" class="footer__link"
+              >Bracelets</a
+            >
+            <a href="collections.html#earrings" class="footer__link"
+              >Earrings</a
+            >
+          </div>
+          <div>
+            <p class="footer__heading">Visit Us</p>
+            <p class="footer__link">Beverly Hills, Sheikh Zayed</p>
+            <p class="footer__link">Mohandseen, Giza</p>
+            <p class="footer__link">Downtown Cairo</p>
+            <p class="footer__link" style="margin-top: 12px">
+              +20 XXX XXX XXXX
+            </p>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span
+            >&copy; 2026 Diamond Club by Sabry Amin. All rights reserved.</span
+          >
+          <span>Designed with elegance in Cairo, Egypt</span>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/20XXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="Chat on WhatsApp"
+      ><i class="fab fa-whatsapp"></i
+    ></a>
+    <a href="#" class="back-to-top" aria-label="Back to top"
+      ><i class="fas fa-arrow-up"></i
+    ></a>
+    <script src="js/main.js"></script>
+  </body>
+</html>

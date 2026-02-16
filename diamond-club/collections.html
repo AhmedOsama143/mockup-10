@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections | Diamond Club by Sabry Amin</title>
+    <meta
+      name="description"
+      content="Explore our curated collections of rings, necklaces, bracelets and earrings. Handcrafted luxury jewellery by Sabry Amin."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav nav--transparent">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">Diamond Club</a>
+        <div class="nav__links">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="collections.html" class="nav__link nav__link--active"
+            >Collections</a
+          >
+          <a href="about.html" class="nav__link">About</a>
+          <a href="contact.html" class="nav__link">Contact</a>
+          <a href="appointment.html" class="nav__link">Appointment</a>
+        </div>
+        <div class="nav__icons">
+          <a
+            href="https://instagram.com/diamondclubjewelleryy"
+            target="_blank"
+            class="nav__icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="tel:+20XXXXXXXXX" class="nav__icon"
+            ><i class="fas fa-phone"></i
+          ></a>
+        </div>
+        <div class="nav__toggle"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero hero--small">
+      <div
+        class="hero__bg"
+        style="background-image: url(&quot;images/hero-collections.jpg&quot;)"
+      ></div>
+      <div class="hero__content">
+        <p class="hero__label">Our Collections</p>
+        <h1 class="hero__title">Timeless Elegance</h1>
+        <p class="hero__subtitle">
+          Discover pieces crafted to be treasured for a lifetime.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter + Products -->
+    <section class="section">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal">
+          <button class="filter-btn filter-btn--active" data-filter="all">
+            All
+          </button>
+          <button class="filter-btn" data-filter="rings">Rings</button>
+          <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+          <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+          <button class="filter-btn" data-filter="earrings">Earrings</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+          <!-- Rings -->
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="rings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/ring-1.jpg"
+                alt="Celestial Diamond Ring"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Celestial Diamond Ring</h3>
+            <p class="product-card__price">LE 125,400</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="rings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/ring-2.jpg"
+                alt="Eternity Diamond Band"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Eternity Diamond Band</h3>
+            <p class="product-card__price">LE 95,200</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="rings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/ring-3.jpg"
+                alt="Solitaire Promise Ring"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Solitaire Promise Ring</h3>
+            <p class="product-card__price">LE 52,000</p>
+          </a>
+
+          <!-- Necklaces -->
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="necklaces"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/necklace-1.jpg"
+                alt="Aurora Pendant Necklace"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Aurora Pendant Necklace</h3>
+            <p class="product-card__price">LE 78,500</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="necklaces"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/necklace-2.jpg"
+                alt="Marquise Vine Necklace"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Marquise Vine Necklace</h3>
+            <p class="product-card__price">LE 178,000</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="necklaces"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/necklace-3.jpg"
+                alt="Classic Tennis Necklace"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Classic Tennis Necklace</h3>
+            <p class="product-card__price">LE 226,000</p>
+          </a>
+
+          <!-- Bracelets -->
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="bracelets"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/bracelet-1.jpg"
+                alt="Royal Tennis Bracelet"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Royal Tennis Bracelet</h3>
+            <p class="product-card__price">LE 189,000</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="bracelets"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/bracelet-2.jpg"
+                alt="Golden Weave Bangle"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Golden Weave Bangle</h3>
+            <p class="product-card__price">LE 156,000</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="bracelets"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/bracelet-3.jpg"
+                alt="Abstract Diamond Bangle"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Abstract Diamond Bangle</h3>
+            <p class="product-card__price">LE 28,000</p>
+          </a>
+
+          <!-- Earrings -->
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="earrings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/earring-1.jpg"
+                alt="Cascade Drop Earrings"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Cascade Drop Earrings</h3>
+            <p class="product-card__price">LE 98,700</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="earrings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/earring-2.jpg"
+                alt="Diamond Halo Studs"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Diamond Halo Studs</h3>
+            <p class="product-card__price">LE 45,000</p>
+          </a>
+          <a
+            href="product.html"
+            class="product-card reveal"
+            data-category="earrings"
+          >
+            <div class="product-card__image">
+              <img
+                src="images/earring-3.jpg"
+                alt="Rose Petal Earrings"
+                loading="lazy"
+              />
+              <div class="product-card__quick">Quick View</div>
+            </div>
+            <h3 class="product-card__name">Rose Petal Earrings</h3>
+            <p class="product-card__price">LE 65,000</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter">
+      <div class="container text-center reveal">
+        <p class="section-label">Stay Connected</p>
+        <h2 class="section-title">Join the Diamond Club</h2>
+        <p class="section-subtitle mx-auto">
+          Be the first to discover new collections, exclusive events, and
+          bespoke offers.
+        </p>
+        <form class="newsletter__form">
+          <input
+            type="email"
+            class="newsletter__input"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" class="newsletter__btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <p class="footer__brand-name">Diamond Club</p>
+            <p class="footer__brand-text">
+              Handcrafted luxury diamond and gold jewellery by Sabry Amin. Where
+              elegance meets distinction since 1995.
+            </p>
+            <div class="footer__social">
+              <a
+                href="https://instagram.com/diamondclubjewelleryy"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div>
+            <p class="footer__heading">Quick Links</p>
+            <a href="collections.html" class="footer__link">Collections</a>
+            <a href="about.html" class="footer__link">Our Story</a>
+            <a href="appointment.html" class="footer__link">Book Appointment</a>
+            <a href="contact.html" class="footer__link">Contact Us</a>
+          </div>
+          <div>
+            <p class="footer__heading">Collections</p>
+            <a href="collections.html#rings" class="footer__link">Rings</a>
+            <a href="collections.html#necklaces" class="footer__link"
+              >Necklaces</a
+            >
+            <a href="collections.html#bracelets" class="footer__link"
+              >Bracelets</a
+            >
+            <a href="collections.html#earrings" class="footer__link"
+              >Earrings</a
+            >
+          </div>
+          <div>
+            <p class="footer__heading">Visit Us</p>
+            <p class="footer__link">Beverly Hills, Sheikh Zayed</p>
+            <p class="footer__link">Mohandseen, Giza</p>
+            <p class="footer__link">Downtown Cairo</p>
+            <p class="footer__link" style="margin-top: 12px">
+              +20 XXX XXX XXXX
+            </p>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span
+            >&copy; 2026 Diamond Club by Sabry Amin. All rights reserved.</span
+          >
+          <span>Designed with elegance in Cairo, Egypt</span>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/20XXXXXXXXX"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="Chat on WhatsApp"
+      ><i class="fab fa-whatsapp"></i
+    ></a>
+    <a href="#" class="back-to-top" aria-label="Back to top"
+      ><i class="fas fa-arrow-up"></i
+    ></a>
+    <script src="js/main.js"></script>
+  </body>
+</html>
